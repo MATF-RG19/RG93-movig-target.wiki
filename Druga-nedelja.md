@@ -1,7 +1,7 @@
 # U drugoj  nedelji odradjeno:
   * Nacrtano pile kao objekat 
   * Postavljena osvetljenja
-  * Izmenjen Makefile(izdvojena deklaracija funkcija u poseban fajl functions.h)
+  * Izmenjen Makefile(izdvojena deklaracija funkcija u poseban fajl objekti.h)
 # Plan za sledecu nedelju:
   * Iscrtati vise pile-objekata
   * Dodati i pod i jos neke objekte
