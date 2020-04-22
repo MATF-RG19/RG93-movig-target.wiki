@@ -10,5 +10,5 @@
   * Naci resenje sa cime bi se pilici gadjalii samo kretanje objekta kojim bi pilici bili gadjani
 
   
-## Slika druge nedelje:
+## Gif druge nedelje:
 ![Gif](https://github.com/MATF-RG19/RG93-movig-target/blob/master/slike/3nedelja.gif)
