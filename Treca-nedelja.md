@@ -7,7 +7,7 @@
   * Dodate i funkcije za realizaciju animacije pilica
 # Plan za sledecu nedelju:
   * Pokusati uraditi deo, u kome ce se pilici na policama gadjati
-  * Naci resenje sa cime bi se pilici gadjali i koji bi nacin toga bio
+  * Naci resenje sa cime bi se pilici gadjalii samo kretanje objekta kojim bi pilici bili gadjani
 
   
 ## Slika druge nedelje:
