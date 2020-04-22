@@ -11,4 +11,4 @@
 
   
 ## Slika druge nedelje:
-![Slika1]()
+![Gift](https://github.com/MATF-RG19/RG93-movig-target/commit/f99b680253b5a30026d35903572cef7a86b27ea7)
