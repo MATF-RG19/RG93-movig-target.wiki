@@ -1,8 +1,10 @@
 # U petoj nedelji odradjeno:
-  * Dodata 
+  * Odradjena kolizija(nestajanje pileta)
+  *Ubrazavanje puske 
+  *Dodato ispisovanje skora
+  *Dodat ispis za preostao broj pogadjanja pileta vrednosti x
 # Plan za sledecu nedelju:
-  * Da pri pogotku metka u pile ,pile i metak nestanu
-  * Dodavanje skora , sakupljanje poena, potencijalni izlazak iz igre,komponente logike
-  
-## Gif cetvrte nedelje:
+  * Postavljanje pozadine,teksture
+  *Postavljanje pocetnog i krajnjeg ekrana
+## Gif pete nedelje:
 ![Gif](https://github.com/MATF-RG19/RG93-movig-target/blob/master/slike/4nedelja.gif)
