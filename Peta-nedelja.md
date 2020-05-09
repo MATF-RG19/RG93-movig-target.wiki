@@ -1,7 +1,7 @@
 # U petoj nedelji odradjeno:
   * Odradjena kolizija(nestajanje pileta)
   * Ubrazavanje puske 
-  * Dodato ispisovanje skora
+  * Dodato ispisivanje skora
   * Dodat ispis za preostao broj pogadjanja pileta vrednosti x
 # Plan za sledecu nedelju:
   * Postavljanje pozadine,teksture
