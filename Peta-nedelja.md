@@ -7,4 +7,4 @@
   * Postavljanje pozadine,teksture
   * Postavljanje pocetnog i krajnjeg ekrana
 ## Gif pete nedelje:
-![Gif]()
+![Gif](https://github.com/MATF-RG19/RG93-movig-target/blob/master/slike/5nedelja.gif)
