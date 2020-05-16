@@ -3,4 +3,4 @@
   * Pocetni ekran 
   * Ekran za kraj igrice
 ## Slika seste nedelje:
-![Slika](https://github.com/MATF-RG19/RG93-movig-target/blob/master/slike/5nedelja.gif)
+![Slika]https://github.com/MATF-RG19/RG93-movig-target/blob/master/slike/6nedelja.png)
